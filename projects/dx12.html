@@ -16,7 +16,7 @@
 <div class="band band-dx">
   <img src="../assets/img/dx/terrain.jpg" alt="DirectX 12 탱크 게임 — 테셀레이션 지형 와이어프레임과 반사 구" width="1168" height="720">
   <div class="band-text wrap">
-    <span class="label">C++ · DirectX 12 · HLSL</span>
+    <span class="label">C++ / DirectX 12 / HLSL</span>
     <h1 class="page-title">DirectX 12 Tank</h1>
     <p class="page-sub">테셀레이션 지형, 반사 구, 거울 차원이 있는 탱크 게임입니다.</p>
   </div>
@@ -24,12 +24,12 @@
 <div class="wrap">
 
 <header class="page-head">
-  <p class="print-url">이성현 · 게임 클라이언트 프로그래머 · sum0heily@gmail.com · https://mintpink0.github.io</p>
+  <p class="print-url">이성현 / 게임 클라이언트 프로그래머 / sum0heily@gmail.com / https://mintpink0.github.io</p>
   <p class="print-url">저장소 https://github.com/mintpink0/DX12-tank</p>
   <dl class="facts-strip">
     <div><dt class="kr-label">기간</dt><dd>2023 2학기</dd></div>
     <div><dt class="kr-label">인원</dt><dd>1명</dd></div>
-    <div><dt class="kr-label">환경</dt><dd>C++ · DirectX 12 · HLSL</dd></div>
+    <div><dt class="kr-label">환경</dt><dd>C++ / DirectX 12 / HLSL</dd></div>
     <div><dt class="kr-label">범위</dt><dd><b>수업 예제 프레임워크 위 개인 작업</b></dd></div>
   </dl>
   <p class="ai-line"><b>예제와 제 작업</b> — 수업 예제 프로젝트(LabProject08-1-2)를 받아 그 위에서 작업했습니다. 절마다 수업 예제를 바탕으로 한 부분과 제가 더한 부분을 나눠 적었습니다.</p>
@@ -63,13 +63,13 @@
         <table>
           <thead><tr><th>입력</th><th>동작</th></tr></thead>
           <tbody>
-            <tr><td>W / S</td><td>전진 · 후진</td></tr>
+            <tr><td>W / S</td><td>전진 / 후진</td></tr>
             <tr><td>마우스 이동</td><td>차체 회전</td></tr>
             <tr><td>왼쪽 버튼 드래그</td><td>포신 위아래 (-70° ~ 20°)</td></tr>
             <tr><td>방향키</td><td>카메라 위치 조절</td></tr>
             <tr><td>Space</td><td>누르는 동안 발사, 포구 화염, 스포트라이트</td></tr>
             <tr><td>F2 / F3</td><td>테셀레이션 고정 20 / 거리 기반</td></tr>
-            <tr><td>F4</td><td>지형 와이어프레임 켜기 · 끄기</td></tr>
+            <tr><td>F4</td><td>지형 와이어프레임 켜기 / 끄기</td></tr>
             <tr><td>F6 / F7</td><td>일반 차원 / 거울 차원으로 바로 이동</td></tr>
             <tr><td>F9</td><td>전체 화면 전환</td></tr>
           </tbody>
@@ -91,16 +91,16 @@
           <ul>
             <li>DirectX 12 프레임워크 (LabProject08-1-2)</li>
             <li>베지어 5×5 도메인 셰이더, 헐 셰이더의 모서리 중점 방식 틀</li>
-            <li>동적 큐브 매핑 (<code>CDynamicCubeMappingObject</code> · <code>Shader</code>)</li>
-            <li>스프라이트 시트 애니메이션 (<code>CMultiSpriteObject</code> · <code>AnimateRowColumn</code>)</li>
+            <li>동적 큐브 매핑 (<code>CDynamicCubeMappingObject</code> / <code>Shader</code>)</li>
+            <li>스프라이트 시트 애니메이션 (<code>CMultiSpriteObject</code> / <code>AnimateRowColumn</code>)</li>
             <li>지형 높이를 따라가는 콜백, 텍스처가 흐르는 물</li>
           </ul>
         </div>
         <div class="mine">
           <h4>제가 더한 것</h4>
           <ul>
-            <li>거울 차원 전체 — 벽 6장 렌더 타깃(<code>_Cube</code> 클래스), <code>Environment_RectPS</code>, 진입 · 복귀, 렌더 분기</li>
-            <li>탱크 부품 조작, 적 배회 · 지형 정렬 · 파괴 연출, 충돌 반응, 점수</li>
+            <li>거울 차원 전체 — 벽 6장 렌더 타깃(<code>_Cube</code> 클래스), <code>Environment_RectPS</code>, 진입 / 복귀, 렌더 분기</li>
+            <li>탱크 부품 조작, 적 배회 / 지형 정렬 / 파괴 연출, 충돌 반응, 점수</li>
             <li>포구에 붙인 발사 화염과 발사 조명, 수면 부유</li>
             <li>물결 수치와 용암 혼합, 테셀레이션 수치(40 → 4)와 노멀 보간</li>
           </ul>
@@ -113,7 +113,7 @@
       <p class="lead">257×257 높이맵을 패치 441개로 나눠 GPU에서 쪼갭니다. 수업 예제의 베지어 패치 틀을 바탕으로 했고, 거리별 분할 수치와 노멀 보간을 제가 더했습니다.</p>
 
       <h3>패치 구조</h3>
-      <p>패치 하나는 높이맵 13×13칸을 덮습니다. 그 안에서 3칸 간격으로 고른 제어점 25개(5×5)를 하나의 패치로 GPU에 보냅니다. 가로 · 세로 21개씩, 모두 441개입니다. 이웃 패치는 경계의 제어점 줄을 함께 사용합니다.</p>
+      <p>패치 하나는 높이맵 13×13칸을 덮습니다. 그 안에서 3칸 간격으로 고른 제어점 25개(5×5)를 하나의 패치로 GPU에 보냅니다. 가로 / 세로 21개씩, 모두 441개입니다. 이웃 패치는 경계의 제어점 줄을 함께 사용합니다.</p>
       <p>도메인 셰이더는 4차 베른슈타인 가중치로 25점을 섞어 위치를 냅니다. 노멀도 같은 가중치로 보간해 조명에 사용합니다.</p>
 
       <h3>분할 계수</h3>
@@ -150,15 +150,15 @@
           <path class="pt-c" d="M170 151 L179 160 L170 169 L161 160 z"/>
           <rect class="panel" x="128" y="178" width="84" height="18" style="stroke:none"/>
           <text class="lb mid" x="170" y="191">내부: 25점 평균</text>
-          <text class="lb mid tp" x="170" y="316">D3D 순서: [0] 왼쪽 · [1] 위 · [2] 오른쪽 · [3] 아래</text>
-          <text class="s mid" x="170" y="334">패치 = 높이맵 13×13칸 · 제어점 3칸 간격 · 441개</text>
+          <text class="lb mid tp" x="170" y="316">D3D 순서: [0] 왼쪽 / [1] 위 / [2] 오른쪽 / [3] 아래</text>
+          <text class="s mid" x="170" y="334">패치 = 높이맵 13×13칸 / 제어점 3칸 간격 / 441개</text>
           </g>
           <!-- 그래프 -->
           <text class="t" x="420" y="34">F3: 거리 → 계수</text>
           <text class="lb end" x="412" y="56">계수</text>
           <path class="ax" d="M420 70 V270 H720"/>
           <path class="ln dash" d="M420 170 H720"/>
-          <text class="lb end" x="716" y="163">F2 · 기본: 고정 20</text>
+          <text class="lb end" x="716" y="163">F2 / 기본: 고정 20</text>
           <polyline class="ln-p" points="420,70 425,70 670,250 720,250"/>
           <g class="pt-p"><circle cx="425" cy="70" r="4.5"/><circle cx="547.5" cy="160" r="4.5"/><circle cx="670" cy="250" r="4.5"/></g>
           <text class="s" x="434" y="66">거리 10 → 40</text>
@@ -191,8 +191,8 @@
           <path class="pt-c" d="M170 141 L179 150 L170 159 L161 150 z"/>
           <rect class="panel" x="128" y="166" width="84" height="18" style="stroke:none"/>
           <text class="lb mid" x="170" y="179">내부: 25점 평균</text>
-          <text class="lb mid tp" x="170" y="298">D3D 순서: [0] 왼쪽 · [1] 위 · [2] 오른쪽 · [3] 아래</text>
-          <text class="s mid" x="170" y="316">패치 = 13×13칸 · 제어점 3칸 간격 · 441개</text>
+          <text class="lb mid tp" x="170" y="298">D3D 순서: [0] 왼쪽 / [1] 위 / [2] 오른쪽 / [3] 아래</text>
+          <text class="s mid" x="170" y="316">패치 = 13×13칸 / 제어점 3칸 간격 / 441개</text>
           <text class="t" x="20" y="358">F3: 거리 → 계수</text>
           <text class="lb end" x="44" y="372">계수</text>
           <path class="ax" d="M50 380 V560 H320"/>
@@ -207,7 +207,7 @@
           <text class="m mid" x="50" y="576">0</text><text class="m mid" x="162.5" y="576">250</text><text class="m mid" x="275" y="576">500</text>
           <text class="s mid" x="185" y="598">카메라까지 거리</text>
         </svg>
-        <figcaption>네모가 모서리 중점입니다. 강조색 테두리 두 개(위 · 왼쪽)는 코드가 넣는 칸과 D3D가 읽는 칸이 어긋난 곳입니다.</figcaption>
+        <figcaption>네모가 모서리 중점입니다. 강조색 테두리 두 개(위 / 왼쪽)는 코드가 넣는 칸과 D3D가 읽는 칸이 어긋난 곳입니다.</figcaption>
       </figure>
 
 <pre><code>float CalculateTessFactor(float3 f3Position)
@@ -240,7 +240,8 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           </tbody>
         </table>
       </div>
-      <p>그래서 거리 기반 모드에서는 패치의 왼쪽 · 위 모서리가 이웃과 다른 점에서 거리를 잽니다. 두 중점이 꽤 떨어져 있어 계수가 몇 단계 달라질 수 있고, 계수가 다르면 같은 곡선을 다른 칸 수로 나눠 경계에 틈이 생길 수 있습니다. 코드로 따져 본 결과이고, 실행 화면에서 틈을 확인하지는 않았습니다. 고정 20 모드에서는 모든 계수가 같아 이 문제가 없습니다.</p>
+      <p>그래서 거리 기반 모드에서는 패치의 왼쪽 / 위 모서리가 이웃과 다른 점에서 거리를 잽니다. 두 중점이 꽤 떨어져 있어 계수가 몇 단계 달라질 수 있고, 계수가 다르면 같은 곡선을 다른 칸 수로 나눠 경계에 틈이 생길 수 있습니다. 코드로 따져 본 결과이고, 실행 화면에서 틈을 확인하지는 않았습니다. 고정 20 모드에서는 모든 계수가 같아 이 문제가 없습니다.</p>
+      <div class="note"><span class="kr-label">다시 만든다면</span>[0]에 왼쪽 모서리 중점, [1]에 위 모서리 중점을 넣어 D3D 순서에 맞추겠습니다. 그다음 F3 모드에서 와이어프레임(F4)으로 패치 경계를 직접 보며 틈이 없는지 확인하겠습니다.</div>
     </section>
 
     <section id="mirror">
@@ -252,7 +253,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
 
       <h3>거울 방</h3>
       <p>방은 한 변이 약 200인 상자이고 벽 6장이 모두 거울입니다. 큐브맵 한 장 대신 벽마다 1024×1024 2D 렌더 타깃을 하나씩 둡니다. 벽 위치에 FOV 85° 카메라를 두고 방 안쪽을 그린 뒤, 벽 셰이더(<code>Environment_RectPS</code>)가 반사 벡터를 그 벽 면의 UV로 바꿔 샘플링합니다.</p>
-      <p>벽을 그릴 때 다른 벽에는 이미 그려 둔 결과가 붙어 있습니다. 그래서 프레임이 지날 때마다 반사 속 반사가 한 겹씩 깊어지고, 탱크가 여러 겹으로 보입니다(01절 사진). 거울 방에서는 하늘, 플레이어, 포구 화염, 벽만 그리고 지형 · 적 · 나무와 충돌 검사는 건너뜁니다.</p>
+      <p>벽을 그릴 때 다른 벽에는 이미 그려 둔 결과가 붙어 있습니다. 그래서 프레임이 지날 때마다 반사 속 반사가 한 겹씩 깊어지고, 탱크가 여러 겹으로 보입니다(01절 사진). 거울 방에서는 하늘, 플레이어, 포구 화염, 벽만 그리고 지형 / 적 / 나무와 충돌 검사는 건너뜁니다.</p>
 
       <figure class="dg wide">
         <svg class="dg-wide" viewBox="0 0 760 336" role="img" aria-label="반사 구와 거울 차원 그림. 왼쪽 일반 차원에는 큐브맵 256, FOV 90도 카메라 6대로 주변을 비추는 반사 구가 있습니다. 구의 충돌 구 반지름 95에 닿으면 오른쪽 거울 방 중앙 높이 162로 이동합니다. 거울 방은 위에서 본 정사각형으로, 벽마다 1024 렌더 타깃과 FOV 85도 카메라가 안쪽을 봅니다. 옆벽 4장에 닿으면 일반 차원의 지형 위 높이 300으로 돌아갑니다.">
@@ -262,7 +263,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           </defs>
           <!-- 일반 차원 -->
           <text class="t" x="16" y="26">일반 차원 — 반사 구</text>
-          <text class="s" x="16" y="46">큐브맵 256² · FOV 90° 카메라 6대</text>
+          <text class="s" x="16" y="46">큐브맵 256² / FOV 90° 카메라 6대</text>
           <text class="s" x="16" y="64">물은 따로 그려 구에 비치지 않음</text>
           <path class="ground" d="M10 252 Q80 228 150 246 T 320 242"/>
           <circle class="sphere" cx="175" cy="160" r="66"/>
@@ -279,10 +280,10 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           <!-- 진입 -->
           <path class="ln-p" d="M262 160 H446" marker-end="url(#mw-ahp)"/>
           <text class="lb mid tp" x="356" y="148">구에 닿으면</text>
-          <text class="lb mid" x="356" y="178">방 중앙 · 높이 162</text>
+          <text class="lb mid" x="356" y="178">방 중앙 / 높이 162</text>
           <!-- 거울 방 -->
           <text class="t" x="460" y="26">거울 차원 — 벽 6장 (위에서 본 그림)</text>
-          <text class="s" x="460" y="46">벽마다 2D 렌더 타깃 1024² · FOV 85° 카메라</text>
+          <text class="s" x="460" y="46">벽마다 2D 렌더 타깃 1024² / FOV 85° 카메라</text>
           <rect class="room" x="460" y="70" width="180" height="180"/>
           <polygon class="cam" points="550,72 514,112 586,112"/>
           <polygon class="cam" points="550,248 514,208 586,208"/>
@@ -293,7 +294,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           <rect class="pt-c" x="540" y="155" width="20" height="10" rx="2"/>
           <text class="lb" x="654" y="118">옆벽 4장에</text>
           <text class="lb" x="654" y="134">닿으면 복귀</text>
-          <text class="lb" x="654" y="190">천장 · 바닥</text>
+          <text class="lb" x="654" y="190">천장 / 바닥</text>
           <text class="lb" x="654" y="206">2장은 생략</text>
           <text class="lb mid tp" x="550" y="274">벽끼리 서로 비춰 반사가 겹침</text>
           <!-- 복귀 -->
@@ -306,7 +307,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
             <marker id="mn-ahp" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="ah-p" d="M0,0 L8,4 L0,8 z"/></marker>
           </defs>
           <text class="t" x="12" y="24">일반 차원 — 반사 구</text>
-          <text class="s" x="12" y="44">큐브맵 256² · FOV 90° 카메라 6대</text>
+          <text class="s" x="12" y="44">큐브맵 256² / FOV 90° 카메라 6대</text>
           <text class="s" x="12" y="62">물은 따로 그려 구에 비치지 않음</text>
           <path class="ground" d="M10 226 Q90 204 170 222 T 300 218"/>
           <circle class="sphere" cx="160" cy="146" r="56"/>
@@ -322,9 +323,9 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           <text class="lb mid" x="52" y="246">플레이어</text>
           <path class="ln-p" d="M160 234 V316" marker-end="url(#mn-ahp)"/>
           <text class="lb tp" x="172" y="266">구에 닿으면</text>
-          <text class="lb" x="172" y="282">방 중앙 · 높이 162</text>
+          <text class="lb" x="172" y="282">방 중앙 / 높이 162</text>
           <text class="t" x="12" y="344">거울 차원 — 벽 6장</text>
-          <text class="s" x="12" y="364">벽마다 2D 렌더 타깃 1024² · FOV 85°</text>
+          <text class="s" x="12" y="364">벽마다 2D 렌더 타깃 1024² / FOV 85°</text>
           <rect class="room" x="70" y="390" width="180" height="180"/>
           <polygon class="cam" points="160,392 124,432 196,432"/>
           <polygon class="cam" points="160,568 124,528 196,528"/>
@@ -334,7 +335,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
           <g class="pt-p"><circle cx="160" cy="390" r="4"/><circle cx="160" cy="570" r="4"/><circle cx="70" cy="480" r="4"/><circle cx="250" cy="480" r="4"/></g>
           <rect class="pt-c" x="150" y="475" width="20" height="10" rx="2"/>
           <text class="lb mid tp" x="160" y="594">벽끼리 서로 비춰 반사가 겹침</text>
-          <text class="lb mid" x="160" y="612">천장 · 바닥 2장은 그림에서 생략</text>
+          <text class="lb mid" x="160" y="612">천장 / 바닥 2장은 그림에서 생략</text>
           <path class="ln dash" d="M254 480 H312 V226" marker-end="url(#mn-ah)"/>
           <text class="lb mid" x="334" y="350" transform="rotate(-90 334 350)">옆벽에 닿으면 지형 위 높이 300으로</text>
         </svg>
@@ -356,13 +357,14 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
             <tr><td>추가 렌더</td><td data-k="일반 차원">씬 6번 (큐브맵 6면)</td><td data-k="거울 차원">씬 6번 (벽 6장)</td></tr>
             <tr><td>렌더 타깃</td><td data-k="일반 차원">256×256 × 6 (큐브 텍스처 1장)</td><td data-k="거울 차원">1024×1024 × 6 (2D 텍스처 6장)</td></tr>
             <tr><td>추가 렌더 픽셀 수</td><td data-k="일반 차원">약 39만 (계산값)</td><td data-k="거울 차원">약 629만, 16배 (계산값)</td></tr>
-            <tr><td>추가 렌더에서 그리는 것</td><td data-k="일반 차원">물을 뺀 씬 전체</td><td data-k="거울 차원">하늘 · 플레이어 · 포구 화염 · 벽</td></tr>
-            <tr><td>추가 렌더의 제출 · GPU 대기</td><td data-k="일반 차원">1번 (6면을 한 번에 제출)</td><td data-k="거울 차원">6번 (벽마다 제출하고 기다림)</td></tr>
+            <tr><td>추가 렌더에서 그리는 것</td><td data-k="일반 차원">물을 뺀 씬 전체</td><td data-k="거울 차원">하늘 / 플레이어 / 포구 화염 / 벽</td></tr>
+            <tr><td>추가 렌더의 제출 / GPU 대기</td><td data-k="일반 차원">1번 (6면을 한 번에 제출)</td><td data-k="거울 차원">6번 (벽마다 제출하고 기다림)</td></tr>
             <tr><td>화면 렌더</td><td data-k="일반 차원">1번</td><td data-k="거울 차원">1번</td></tr>
           </tbody>
         </table>
       </div>
       <p>거울 모드는 벽 하나를 그릴 때마다 커맨드 리스트를 닫아 제출하고, GPU가 끝날 때까지 기다린 뒤 같은 할당자를 다시 사용합니다. 프레임 시간은 재지 않았습니다. 위 숫자는 코드로 센 값이고, 타이머에는 60fps 상한이 걸려 있습니다.</p>
+      <div class="note"><span class="kr-label">다시 만든다면</span>벽 6장을 한 커맨드 리스트에 이어서 기록하고 한 번만 제출해, GPU 대기를 6번에서 1번으로 줄이겠습니다. 바꾸기 전과 후의 프레임 시간을 GPU 타임스탬프로 재서 비교하겠습니다.</div>
     </section>
 
     <section id="combat">
@@ -384,16 +386,16 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
             <li>적의 위쪽 벡터와 지형 법선 사이 각도를 구해, 매 프레임 그 각의 10%만큼 기울입니다.</li>
             <li>물 위에서는 기울이지 않고 위아래로 오르내리며 떠 있습니다.</li>
           </ul>
-          <span class="tech">UpdateEnemyUp · UpdateEnemyHeight</span>
+          <span class="tech">UpdateEnemyUp / UpdateEnemyHeight</span>
         </div>
         <div class="card">
           <h3>파괴 연출과 점수</h3>
           <ul>
             <li>총알 구(반지름 2)와 적 구(탱크 10, 트럭 15)로 맞았는지 봅니다. 한 번 맞을 때마다 체력이 1 줄고, 50번 맞으면 부서집니다.</li>
-            <li>부서지면 몸체 · 포 · 바퀴 같은 부품이 1초 동안 사방으로 흩어지며 돌고, 그 뒤 적이 사라집니다. 흩어지는 방향은 피보나치 반구 샘플링으로 미리 만들어 둡니다.</li>
+            <li>부서지면 몸체 / 포 / 바퀴 같은 부품이 1초 동안 사방으로 흩어지며 돌고, 그 뒤 적이 사라집니다. 흩어지는 방향은 피보나치 반구 샘플링으로 미리 만들어 둡니다.</li>
             <li>1대에 100점, 200점이면 Direct2D로 「YOU WIN!」을 표시합니다.</li>
           </ul>
-          <span class="tech">CheckBulletByObjectCollisions · Enemy1DeathAnimation</span>
+          <span class="tech">CheckBulletByObjectCollisions / Enemy1DeathAnimation</span>
         </div>
         <div class="card">
           <h3>충돌 반응</h3>
@@ -411,7 +413,7 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
             <li>Space를 누르는 동안 스프라이트 시트 두 장을 포구 앞에 붙여 카메라를 향하게 하고, 약 1.5초 주기로 재생합니다.</li>
             <li>같은 동안 플레이어 위치에서 바라보는 방향으로 스포트라이트를 켭니다.</li>
           </ul>
-          <span class="tech">CMultiSpriteObject::Render · m_pLights[1]</span>
+          <span class="tech">CMultiSpriteObject::Render / m_pLights[1]</span>
         </div>
       </div>
       <p>스프라이트 시트를 넘기는 부분(<code>AnimateRowColumn</code>)은 수업 예제를 바탕으로 했고, 포구 위치에 붙이고 발사 입력과 조명에 묶은 것은 제가 더했습니다.</p>
@@ -422,8 +424,8 @@ output.fTessEdges[1] = CalculateTessFactor(e1);  <span class="c">// [1]은 v=0(�
 </div>
 
 <footer class="foot">
-  <span>이성현 · 게임 클라이언트 프로그래머</span>
-  <a class="no-print" href="code-dungeon.html">← 이전 프로젝트 · Code Dungeon</a>
+  <span>이성현 / 게임 클라이언트 프로그래머</span>
+  <a class="no-print" href="code-dungeon.html">← 이전 프로젝트 / Code Dungeon</a>
 </footer>
 </div>
 <script src="../assets/js/site.js?v=20261023k"></script>

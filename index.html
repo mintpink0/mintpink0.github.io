@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>이성현 포트폴리오</title>
-<meta name="description" content="게임 클라이언트 프로그래머 이성현의 포트폴리오 — INSTRUCTION(Unity 6), Code Dungeon(C++ · DirectX 12)">
+<meta name="description" content="게임 클라이언트 프로그래머 이성현의 포트폴리오 — INSTRUCTION(Unity 6), Code Dungeon(C++ / DirectX 12)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&amp;family=Gothic+A1:wght@700;800&amp;family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;family=Nanum+Gothic+Coding&amp;display=swap">
@@ -30,7 +30,7 @@
     <h2 class="h-title">About Me<span>자기소개</span></h2>
     <div class="h-about">
       <p>안녕하세요, 게임 클라이언트 프로그래머를 준비하고 있는 이성현입니다.</p>
-      <p>C++ · DirectX 12 자체 엔진으로 만든 졸업작품에서 네비게이션 메시, A* 길찾기, 몬스터 4종의 상태 전환 조건, ImGui 편집 툴을 직접 구현했습니다. 최근 Unity 팀 프로젝트(성과공유회 우수상)에서는 코드 작성을 AI에 맡기고, 게임 규칙의 구조와 검증 기준을 정하고 AI 결과물을 받아들일지 판단했습니다.</p>
+      <p>C++ / DirectX 12 팀 자체 엔진으로 만든 졸업작품 Code Dungeon에서는 게임플레이 프로그래밍을 맡아 네비게이션 메시, A* 길찾기, 몬스터 4종의 상태 전환 조건, ImGui 편집 툴을 직접 구현했습니다. 최근 Unity 팀 프로젝트 INSTRUCTION(성과공유회 우수상)에서는 게임 규칙을 엔진과 분리하는 시스템 구조와 검증 기준을 정하고, AI가 작성한 코드와 제안을 검증해 채택/기각을 판단했습니다. 코드 작성은 대부분 AI(Claude + Unity CLI)에 맡겼습니다.</p>
     </div>
   </section>
 
@@ -44,25 +44,26 @@
         <figure class="h-shot"><img src="assets/img/ins/hallway.jpg" alt="INSTRUCTION 플레이 화면 — 태블릿 근무 지시와 복도의 마네킹 무리" width="1319" height="729" loading="lazy"></figure>
       </div>
       <div class="h-body">
-        <h3>INSTRUCTION <span class="h-badge">우수상 · 참여 팀 중 1위</span></h3>
-        <p class="h-sub">1인칭 공포 · Unity 6</p>
+        <h3>INSTRUCTION <span class="h-badge">우수상 / 참여 팀 중 1위</span></h3>
+        <p class="h-sub">1인칭 공포 / Unity 6</p>
         <dl class="h-meta">
-          <dt>기간</dt><dd>2026.08 – 2026.10 (8주)</dd>
-          <dt>인원</dt><dd>4명 (프로그래머 2 · 기획 1 · 아트 1)</dd>
+          <dt>기간</dt><dd>2026.08.20 – 2026.10.15 (8주)</dd>
+          <dt>인원</dt><dd>4명 (프로그래머 2 / 기획 1 / 아트 1)</dd>
           <dt>언어</dt><dd>C#</dd>
-          <dt>환경</dt><dd>Unity 6 · URP · Claude 데스크톱 앱 + Unity CLI · Git LFS</dd>
+          <dt>환경</dt><dd>Unity 6 / URP / Claude 데스크톱 앱 + Unity CLI(MCP) / Git LFS</dd>
         </dl>
         <p class="h-intro">폐교의 야간 경비원이 되어 근무수칙을 지키며 다섯 밤을 버티는 공포 게임입니다. 수칙을 잘 지킬수록 회사 문자 지시가 수칙과 어긋나고, 플레이어는 무엇을 믿을지 고민하게 됩니다.</p>
         <h4>담당 및 주요 구현</h4>
-        <p class="h-duty"><b>담당</b> 시스템 프로그래밍 · 시스템 기획 (수칙 판정, 공포 이벤트 배치, 공포 디렉터)</p>
+        <p class="h-duty"><b>담당</b> 시스템 프로그래밍 / 시스템 기획 (수칙 판정, 공포 이벤트 배치, 공포 디렉터)</p>
         <ul class="h-did">
+          <li><b>구조</b> 게임을 켜지 않고도 축 값을 넣어 시험할 수 있게 규칙(Core)과 화면(Flow)을 분리하는 기준을 정하고, 시뮬레이션과 자동 테스트 666개(발표 시점 기준)로 검증</li>
           <li><b>공포 디렉터</b> 레프트 4 데드 2의 디렉터에서 아이디어를 얻어, 긴장도에 따라 놀람의 간격을 조절하고 조우 타이밍과 플레이어 유도를 관리</li>
-          <li><b>조우 설계</b> 대표 조우 · 놀람 8종의 시작 조건과 상태 패턴 설계. 시야 밖 등장, 런타임 NavMesh, 손전등 판정 등을 사용</li>
-          <li><b>편성 재설계</b> 플레이테스트에서 조우가 자주 안 나와, 시뮬레이션을 실제로 마주쳤는지 기준으로 다시 세어 보니 미숙 플레이어가 조우를 다 본 판이 33%뿐이었음. 날짜별 고정 편성으로 전환</li>
-          <li><b>구조</b> 게임을 켜지 않고도 축 값을 넣어 시험할 수 있게 규칙 코드를 Unity와 분리하는 기준을 정하고, 시뮬레이션 · 자동 테스트로 검증</li>
-          <li><b>런타임 연동</b> 판정 결과로 조명 · CCTV · 조우 몬스터를 움직이는 Unity 코드</li>
+          <li><b>조우 설계</b> 대표 조우 / 놀람 8종의 시작 조건과 상태 패턴 설계. 시야 밖 등장, 런타임 NavMesh, 손전등 판정 등을 사용</li>
+          <li><b>편성 재설계</b> 플레이테스트에서 조우가 자주 안 나와, 배정 기준 76%였던 목격률을 실제로 마주쳤는지 기준으로 다시 세어 보니 미숙 플레이어는 33%뿐이었음. 날짜별 고정 편성으로 전환</li>
+          <li><b>런타임 연동</b> 판정 결과로 조명 / CCTV / 조우 몬스터를 움직이는 Unity 코드</li>
+          <li><b>종료 후</b> 기획자 데이터 테이블(xlsx)을 코드에 연동 (2026.11)</li>
         </ul>
-        <p class="h-ai">코드는 대부분 Claude가 작성했습니다. 저는 만들 기능과 확인 기준을 정하고, 결과물을 쓸지 버릴지 판단했습니다.</p>
+        <p class="h-ai">코드는 대부분 Claude가 작성했습니다. 저는 만들 기능과 확인 기준을 정하고, 결과물을 쓸지 버릴지 판단했습니다. 자동 테스트도 검증 기준은 제가 설계하고 테스트 코드는 AI가 작성했습니다.</p>
         <p class="h-links"><a href="projects/instruction.html" class="btn btn-main">상세보기</a><a class="btn" href="https://github.com/KimJinsun610/NCAI_BrokenCompass" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://youtu.be/4G3LkPagvS8" target="_blank" rel="noopener">YouTube</a></p>
       </div>
     </article>
@@ -74,22 +75,23 @@
       </div>
       <div class="h-body">
         <h3>Code Dungeon <span class="h-badge">졸업작품</span></h3>
-        <p class="h-sub">3D 던전 액션 · C++ · DirectX 12 자체 엔진</p>
+        <p class="h-sub">3D 던전 액션 / C++ 게임플레이 / DirectX 12 팀 자체 엔진</p>
         <dl class="h-meta">
-          <dt>기간</dt><dd>2024.01 – 2024.07</dd>
-          <dt>인원</dt><dd>3명 (팀장: 프레임워크 · 애니메이션 · 서버 / 팀원: 셰이더 · 파티클 · UI / 본인)</dd>
-          <dt>언어</dt><dd>C++ · HLSL</dd>
-          <dt>환경</dt><dd>DirectX 12 자체 프레임워크 (엔진 · 클라이언트 · 툴) · ImGui · ImGuizmo</dd>
+          <dt>기간</dt><dd>2024.01 – 2024.08 (8개월)</dd>
+          <dt>인원</dt><dd>3명 (본인: 게임플레이 / 팀장: 프레임워크, 애니메이션, 서버 / 팀원: 셰이더, 파티클, UI)</dd>
+          <dt>언어</dt><dd>C++</dd>
+          <dt>환경</dt><dd>DirectX 12 팀 자체 프레임워크 (엔진, 클라이언트, 툴) / ImGui / ImGuizmo</dd>
         </dl>
         <p class="h-intro">탐색과 전투가 섞인 3D 던전 액션 게임입니다. 던전을 이동하며 몬스터 패턴을 익히고 보스를 공략합니다.</p>
         <h4>담당 및 주요 구현</h4>
-        <p class="h-duty"><b>담당</b> 네비게이션, 몬스터 AI, 플레이어, 툴 (렌더링 · 서버는 팀장 · 팀원)</p>
+        <p class="h-duty"><b>담당</b> 게임플레이 프로그래밍 — 네비게이션 메시, A* 길찾기, 몬스터 AI, 플레이어 로직, ImGui 편집 툴 (렌더링과 서버는 팀원 담당)</p>
         <ul class="h-did">
-          <li><b>네비게이션</b> Cell → Navigation → Region → Stage 계층 구조, 여러 프레임에 나눠 진행하는 A*, 가시선 검사로 경로 직선화</li>
+          <li><b>네비게이션 메시</b> Cell → Navigation → Region → Stage 계층. 소유는 shared_ptr로 위에서 아래로만 두고, 이웃은 weak_ptr(구역) / int 인덱스(셀)로 가리켜 순환 참조를 막음</li>
+          <li><b>A*</b> 여러 프레임에 나눠 진행하는 탐색, 가시선 검사로 경로 직선화</li>
           <li><b>설계 판단</b> 구역을 나눠 최적화하려다 경계 버그만 늘고 체감 이득도 없어 하나로 통합</li>
           <li><b>디버깅</b> 나선 계단 순간이동 버그를 셀 판정의 높이 문제까지 추적해 수정</li>
-          <li><b>전투</b> 몬스터 4종 상태 전환 조건 · 패턴 (미노타우르스 3회 피격 후 5초 슈퍼아머), 플레이어 콤보 · 구르기 · 기상</li>
-          <li><b>툴</b> ImGui 네비게이션 메시 편집 툴, 몬스터 · 오브젝트 레벨 배치 툴</li>
+          <li><b>전투</b> 몬스터 4종 상태 전환 조건 / 패턴 (미노타우르스 3회 피격 후 5초 슈퍼아머), 플레이어 콤보 / 구르기 / 기상</li>
+          <li><b>툴</b> ImGui 네비게이션 메시 편집 툴, 몬스터 / 오브젝트 레벨 배치 툴</li>
         </ul>
         <p class="h-links"><a href="projects/code-dungeon.html" class="btn btn-main">상세보기</a><a class="btn" href="https://github.com/PTH9043/GraduateProject" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.youtube.com/watch?v=hQBBsoL_ETs&amp;t=243s" target="_blank" rel="noopener">YouTube</a></p>
       </div>
@@ -102,19 +104,19 @@
       </div>
       <div class="h-body">
         <h3>DirectX 12 Tank</h3>
-        <p class="h-sub">3D 탱크 게임 · C++ · DirectX 12</p>
+        <p class="h-sub">3D 탱크 게임 / C++ / DirectX 12</p>
         <dl class="h-meta">
           <dt>기간</dt><dd>2023 2학기</dd>
           <dt>인원</dt><dd>1명</dd>
-          <dt>언어</dt><dd>C++ · HLSL</dd>
-          <dt>환경</dt><dd>DirectX 12 · 수업 예제 프레임워크 위에 직접 구현</dd>
+          <dt>언어</dt><dd>C++ / HLSL</dd>
+          <dt>환경</dt><dd>DirectX 12 / 수업 예제 프레임워크 위에 직접 구현</dd>
         </dl>
         <h4>주요 구현</h4>
         <ul class="h-did">
           <li><b>거울 차원</b> 벽 6장에 렌더 타깃을 하나씩 두어 서로 비추는 거울 방, 반사 구에 닿으면 이 방으로 이동</li>
           <li><b>테셀레이션</b> 수업 예제의 베지어 패치에 카메라 거리에 따른 분할(40 → 4)과 노멀 보간을 더함</li>
           <li><b>환경 매핑</b> 수업 예제의 동적 큐브 매핑으로 주변을 비추는 반사 구</li>
-          <li><b>게임플레이</b> 적 배회 · 파괴 연출, 충돌 판정, 물결 수면, 포구 스프라이트 화염</li>
+          <li><b>게임플레이</b> 적 배회 / 파괴 연출, 충돌 판정, 물결 수면, 포구 스프라이트 화염</li>
         </ul>
         <p class="h-links"><a href="projects/dx12.html" class="btn btn-main">상세보기</a><a class="btn" href="https://github.com/mintpink0/DX12-tank" target="_blank" rel="noopener">GitHub</a></p>
       </div>
@@ -123,10 +125,11 @@
 
   <!-- 3. 학력 -->
   <section class="h-sec" id="education">
-    <h2 class="h-title">Education<span>학력 · 교육</span></h2>
+    <h2 class="h-title">Education<span>학력 / 교육 / 어학</span></h2>
     <ul class="h-list">
-      <li><div><b>2026 미래내일 일경험사업 (프로젝트형) · NC AI</b><span>‘Design Your World : VARCO로 완성하는 게임 직무’ — 4인 팀 게임 개발, 성과공유회 우수상</span></div><time>2026.08 – 2026.10</time></li>
-      <li><div><b>한국공학대학교 게임공학과</b><span>학사 졸업 · 학점 3.58 / 4.5</span></div><time>2019.03 – 2025.02</time></li>
+      <li><div><b>2026 미래내일 일경험사업 (프로젝트형) / NC AI</b><span>‘Design Your World : VARCO로 완성하는 게임 직무’ — 4인 팀 게임 개발, 성과공유회 우수상</span></div><time>2026.08 – 2026.10</time></li>
+      <li><div><b>어학</b><span>TOEIC 930 / TOEIC Speaking AL (170)</span></div><time>2026.07</time></li>
+      <li><div><b>한국공학대학교 게임공학과</b><span>학사 졸업, 학점 3.58 / 4.5</span></div><time>2019.03 – 2025.02</time></li>
       <li><div><b>마포고등학교</b><span>과학중점 졸업</span></div><time>2016.03 – 2019.02</time></li>
     </ul>
   </section>
@@ -146,15 +149,15 @@
     <h2 class="h-title">Tech Stack<span>기술 스택</span></h2>
     <dl class="h-stack">
       <dt>Core</dt><dd><span>C++</span><span>DirectX 12</span></dd>
-      <dt>Experienced</dt><dd><span>Unity 6 (URP)</span><span>C#</span><span>HLSL</span><span>ImGui · ImGuizmo</span><span>Unity Test Framework</span><span>Git · Git LFS</span></dd>
-      <dt>AI Tools</dt><dd><span>Claude (Opus 5.5)</span><span>Unity CLI</span></dd>
+      <dt>Experienced</dt><dd><span>Unity 6 (URP)</span><span>C#</span><span>HLSL</span><span>ImGui / ImGuizmo</span><span>Unity Test Framework</span><span>Git / Git LFS</span></dd>
+      <dt>AI Tools</dt><dd><span>Claude + Unity CLI</span></dd>
     </dl>
   </section>
 
 
 
   <footer class="foot">
-    <span>이성현 · 게임 클라이언트 포트폴리오</span>
+    <span>이성현 / 게임 클라이언트 포트폴리오</span>
     <a href="#projects">↑ 프로젝트 목록</a>
   </footer>
 </div>
